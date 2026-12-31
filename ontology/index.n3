@@ -1,6 +1,6 @@
-@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix eco: <https://ns.civics.au/ecopunk/ontology/biosphere#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 
-<https://ecopunk.org/entity/taxa/licuala-ramsayi> a eco:FloraSpecimen ;
+<https://ns.civics.au/ecopunk/entity/taxa/licuala-ramsayi> a eco:FloraSpecimen ;
     dct:title "Licuala ramsayi (Daintree fan palm)" ;
-    eco:primaryTaxon <https://ecopunk.org/entity/taxa/licuala-ramsayi#taxon> .
+    eco:primaryTaxon <https://ns.civics.au/ecopunk/entity/taxa/licuala-ramsayi#taxon> .

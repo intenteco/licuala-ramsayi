@@ -3,7 +3,7 @@
   "name": "licuala-ramsayi",
   "domain": "biosphere",
   "work_packet": "TW-26",
-  "entity_iri": "https://ecopunk.org/entity/taxa/licuala-ramsayi",
+  "entity_iri": "https://ns.civics.au/ecopunk/entity/taxa/licuala-ramsayi",
   "entry_source": "source/licuala-ramsayi.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",

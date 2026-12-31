@@ -1,9 +1,9 @@
-@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix eco: <https://ns.civics.au/ecopunk/ontology/biosphere#> .
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://ecopunk.org/entity/taxa/licuala-ramsayi> a eco:FloraSpecimen ;
+<https://ns.civics.au/ecopunk/entity/taxa/licuala-ramsayi> a eco:FloraSpecimen ;
     dct:title "Licuala ramsayi (Daintree fan palm)" ;
     dwc:scientificName "Licuala ramsayi" ;
     dwc:vernacularName "Daintree fan palm" ;
@@ -14,7 +14,7 @@
     eco:adultMassKg "420.0"^^xsd:decimal ;
     eco:groundContact "root_collar_y_0" ;
     eco:nonViolent true ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/licuala-ramsayi#socket_root_collar> ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/licuala-ramsayi#socket_perch> ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/licuala-ramsayi#socket_fruit> ;
-    eco:hasSocket <https://ecopunk.org/entity/taxa/licuala-ramsayi#socket_prop> .
+    eco:hasSocket <https://ns.civics.au/ecopunk/entity/taxa/licuala-ramsayi#socket_root_collar> ;
+    eco:hasSocket <https://ns.civics.au/ecopunk/entity/taxa/licuala-ramsayi#socket_perch> ;
+    eco:hasSocket <https://ns.civics.au/ecopunk/entity/taxa/licuala-ramsayi#socket_fruit> ;
+    eco:hasSocket <https://ns.civics.au/ecopunk/entity/taxa/licuala-ramsayi#socket_prop> .

@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/licuala-ramsayi",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/licuala-ramsayi",
   "slug": "licuala-ramsayi",
   "title": "Licuala ramsayi (Daintree fan palm)",
   "source_repo": "eco-intent",
