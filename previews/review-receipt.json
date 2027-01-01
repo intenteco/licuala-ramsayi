@@ -2,26 +2,26 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      2.2446999549865723,
-      10.0,
-      2.49222993850708
+      2.2385387420654297,
+      10.00173282623291,
+      2.493335008621216
     ],
     "bounds_min": [
-      -2.5787301063537598,
-      0.0,
-      -2.5217199325561523
+      -2.5841922760009766,
+      0.00013428526290226728,
+      -2.520092010498047
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 17.190107345581055,
+    "camera_distance": 17.191265106201172,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
-      -0.16701507568359375,
-      5.0,
-      -0.014744997024536133
+      -0.17282676696777344,
+      5.000933647155762,
+      -0.013378500938415527
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
-    "holo_segment_count": 60,
+    "holo_segment_count": 56,
     "lighting": {
       "ambient_intensity": 0.44999998807907104,
       "clear_color": [
@@ -44,80 +44,80 @@
     },
     "materials": "canonical-MAT1",
     "normals": "authored",
-    "requested_camera_distance": 17.190107345581055,
+    "requested_camera_distance": 17.191265106201172,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
-    "triangle_count": 41588,
-    "vertex_count": 21308,
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
+    "triangle_count": 8970,
+    "vertex_count": 4999,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 603008,
-    "path": "\\/?/<workspace>/eco-intent/licuala-ramsayi/dist/licuala-ramsayi.10d",
-    "sha256": "babbb3f243fddde5d2f3a4d7256df83d7be64776765354ca59042df4ff6f8036"
+    "bytes": 1404608,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\licuala-ramsayi\\subd_production16\\export\\licuala-ramsayi-pbr.10d",
+    "sha256": "468a6abd1aa3f5d5493e40e35058c864c3e53474a66afa09bc9f2fd307e2f008"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 169251,
-      "camera_distance_applied": 17.190107345581055,
-      "camera_distance_requested": 17.190107345581055,
+      "bytes": 4832145,
+      "camera_distance_applied": 17.191265106201172,
+      "camera_distance_requested": 17.191265106201172,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
-        -0.16701507568359375,
-        5.0,
-        -0.014744997024536133
+        -0.17282676696777344,
+        5.000933647155762,
+        -0.013378500938415527
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "4807d3551a56bc393e103b8fcbd47252158671b909ac75c1c6a62ccfac2713e7",
+      "sha256": "4112c9cd81589805d66fd0d7460b6553ae620deac178cff38d7c0cb582f921fa",
       "width": 2048
     },
     {
-      "bytes": 176193,
-      "camera_distance_applied": 17.190107345581055,
-      "camera_distance_requested": 17.190107345581055,
+      "bytes": 4827612,
+      "camera_distance_applied": 17.191265106201172,
+      "camera_distance_requested": 17.191265106201172,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        -0.16701507568359375,
-        5.0,
-        -0.014744997024536133
+        -0.17282676696777344,
+        5.000933647155762,
+        -0.013378500938415527
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "ffd113b04367cad6ba407ee53a97a18dc94c23c1bd405ced5cd1c08c7fa2320c",
+      "sha256": "0d87a143d0cbfdb30ae797a73fc1d3a55fcd5c48e0d9e1b0afa32fdf54f84524",
       "width": 2048
     },
     {
-      "bytes": 183499,
-      "camera_distance_applied": 17.190107345581055,
-      "camera_distance_requested": 17.190107345581055,
+      "bytes": 4821076,
+      "camera_distance_applied": 17.191265106201172,
+      "camera_distance_requested": 17.191265106201172,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
-        -0.16701507568359375,
-        5.0,
-        -0.014744997024536133
+        -0.17282676696777344,
+        5.000933647155762,
+        -0.013378500938415527
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "a7b51e8fa4d360b8225516278588092c23bdda233315d95a6e195bff9b4ff98a",
+      "sha256": "2aed6b1949d21134635439fcf3849417cea6dd8a7efb2bf2f6cd2698f8076d37",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-26",
-  "slug": "licuala-ramsayi",
-  "inspected_by_generator": false
+  ]
 }
