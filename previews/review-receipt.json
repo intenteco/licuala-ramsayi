@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1411200,
-    "path": "\\\\?\\C:\\github\\eco-intent\\licuala-ramsayi\\dist\\licuala-ramsayi-pbr.10d",
+    "path": "licuala-ramsayi/dist/licuala-ramsayi-pbr.10d",
     "sha256": "db377c7eda1714c0e10d00ef4e5cb639b44c469539d6abdf28b24898d3d83ff6"
   },
   "textures": {
     "asset_key": "outputs/licuala-ramsayi-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\licuala-ramsayi\\dist\\licuala-ramsayi.hmc",
+    "hmc_path": "licuala-ramsayi/dist/licuala-ramsayi.hmc",
     "hmc_sha256": "9c801094997668d4b8e1bad8b6060e7d28a5920b73225cb15ff14ae056c57e93",
     "requested": 0,
     "resident": 0
